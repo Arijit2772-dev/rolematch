@@ -1,0 +1,40 @@
+{
+  "jobs": 2145,
+  "passages": 16154,
+  "queries": 38,
+  "skipped": 2,
+  "modes": {
+    "bm25": {
+      "ndcg": 0.269,
+      "precision": 0.216,
+      "mrr": 0.483,
+      "median_ms": 1.9
+    },
+    "dense": {
+      "ndcg": 0.394,
+      "precision": 0.337,
+      "mrr": 0.574,
+      "median_ms": 4.1
+    },
+    "hybrid": {
+      "ndcg": 0.391,
+      "precision": 0.332,
+      "mrr": 0.61,
+      "median_ms": 4.6
+    }
+  },
+  "ndcg_diff_95ci": {
+    "dense-bm25": [
+      0.043,
+      0.208
+    ],
+    "hybrid-bm25": [
+      0.064,
+      0.181
+    ],
+    "hybrid-dense": [
+      -0.066,
+      0.059
+    ]
+  }
+}

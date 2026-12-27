@@ -1,0 +1,162 @@
+[
+ {
+  "want": "I like making the screens and buttons people click in a browser",
+  "title": "front.?end|\\bUI\\b|web engineer"
+ },
+ {
+  "want": "I enjoy servers, APIs and databases more than anything users see",
+  "title": "back.?end"
+ },
+ {
+  "want": "I want to build for phones, iPhone or Android",
+  "title": "\\b(ios|android|mobile)\\b"
+ },
+ {
+  "want": "teaching computers to learn patterns from data and shipping those models",
+  "title": "machine learning|\\bML\\b"
+ },
+ {
+  "want": "asking questions of data, writing SQL and running experiments to guide decisions",
+  "title": "data scientist|data analyst|data science"
+ },
+ {
+  "want": "building pipelines that move and clean huge amounts of data",
+  "title": "data engineer"
+ },
+ {
+  "want": "keeping websites up, being on call and automating servers",
+  "title": "reliability|\\bSRE\\b|devops|infrastructure engineer"
+ },
+ {
+  "want": "breaking into systems to find weaknesses before attackers do",
+  "title": "offensive security|penetration|red team|security engineer|product security|application security"
+ },
+ {
+  "want": "deciding what the team should build next and talking to customers about it",
+  "title": "product manager"
+ },
+ {
+  "want": "drawing how an app should look and feel",
+  "title": "product designer|\\bUX\\b|designer"
+ },
+ {
+  "want": "selling software to large companies and closing deals",
+  "title": "account executive"
+ },
+ {
+  "want": "helping customers after they buy and making sure they renew",
+  "title": "customer success|renewal"
+ },
+ {
+  "want": "finding new business by cold calling and emailing",
+  "title": "(sales|business) development rep|\\bSDR\\b|\\bBDR\\b"
+ },
+ {
+  "want": "showing the technology to a buyer and answering their technical questions",
+  "title": "solutions? (architect|engineer|consultant)|sales engineer|pre.?sales"
+ },
+ {
+  "want": "hiring people and running interviews",
+  "title": "recruit|talent acquisition|sourcer"
+ },
+ {
+  "want": "closing the books each month and recording transactions",
+  "title": "accountant|accounting"
+ },
+ {
+  "want": "reading contracts and advising on the law",
+  "title": "counsel|attorney|legal"
+ },
+ {
+  "want": "budgets, forecasts and telling leaders where the money goes",
+  "title": "FP&A|financial analyst|finance (manager|partner|analyst)|strategic finance"
+ },
+ {
+  "want": "fixing problems that users write in about",
+  "title": "support (engineer|specialist|associate|representative|analyst)|technical support|customer support"
+ },
+ {
+  "want": "writing guides so developers understand the product",
+  "title": "technical writer|documentation|developer educat"
+ },
+ {
+  "want": "leading a group of programmers and helping them grow",
+  "title": "engineering manager|manager,? (software )?engineering"
+ },
+ {
+  "want": "running big cross-team projects and keeping everyone on schedule",
+  "title": "program manager|project manager|\\bTPM\\b"
+ },
+ {
+  "want": "filing what governments charge companies and staying compliant with it",
+  "title": "\\btax\\b"
+ },
+ {
+  "want": "stopping stolen cards and fake accounts",
+  "title": "fraud|risk"
+ },
+ {
+  "want": "making sure money laundering rules are followed",
+  "title": "compliance|\\bAML\\b|financial crime"
+ },
+ {
+  "want": "planning ads and growing the number of people who sign up online",
+  "title": "growth marketing|performance marketing|paid (media|search|social)|digital marketing|demand gen"
+ },
+ {
+  "want": "organising conferences and meetups",
+  "title": "\\bevents?\\b"
+ },
+ {
+  "want": "talking to journalists and protecting the company's reputation",
+  "title": "communications|public relations|\\bPR\\b"
+ },
+ {
+  "want": "paying employees correctly and on time",
+  "title": "payroll"
+ },
+ {
+  "want": "designing salary bands and employee perks",
+  "title": "compensation|total rewards|benefits"
+ },
+ {
+  "want": "helping managers with people problems at work",
+  "title": "people partner|HR business partner|\\bHRBP\\b|employee relations|people business"
+ },
+ {
+  "want": "checking internal controls and reporting weaknesses to the board",
+  "title": "internal audit|\\baudit"
+ },
+ {
+  "want": "negotiating with suppliers and buying things for the company",
+  "title": "procurement|sourcing manager|vendor"
+ },
+ {
+  "want": "building relationships with other companies that resell our product",
+  "title": "partner (manager|development|sales|account)|partnerships|alliances"
+ },
+ {
+  "want": "fixing laptops and accounts for staff in the office",
+  "title": "\\bIT (support|engineer|specialist|manager|admin)|corporate engineer|help.?desk|systems administrator"
+ },
+ {
+  "want": "finding bugs before release and automating the checks",
+  "title": "\\bQA\\b|quality (engineer|assurance)|\\bSDET\\b|test engineer"
+ },
+ {
+  "want": "a student placement for a few months before graduating",
+  "title": "\\bintern(ship)?\\b"
+ },
+ {
+  "want": "running the front desk and looking after the building",
+  "title": "workplace|office manager|facilities|receptionist"
+ },
+ {
+  "want": "supporting a senior leader's calendar and travel",
+  "title": "executive (assistant|business partner)|administrative"
+ },
+ {
+  "want": "teaching customers to use the product in classes",
+  "title": "\\btrainer\\b|instructor|training|curriculum|enablement"
+ }
+]

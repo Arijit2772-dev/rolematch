@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoleMatch</title>
+<style>
+:root{--ink:#17211b;--soft:#5b6a61;--line:#d9dfd8;--paper:#f7f8f4;--card:#fff;--accent:#1f6b47}
+@media(prefers-color-scheme:dark){:root{--ink:#e8ede8;--soft:#9dada2;--line:#2f3a33;--paper:#121713;--card:#1a211c;--accent:#7fcfa4}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 16px 80px}h1{font-size:30px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+p{margin:0}.sub{color:var(--soft);margin-bottom:28px}label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+textarea,input{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 12px}
+textarea{min-height:88px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 18px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{font:inherit;font-weight:600;border:0;border-radius:8px;padding:11px 20px;background:var(--accent);color:var(--paper);cursor:pointer}button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}#status{color:var(--soft);margin:24px 0 10px;min-height:1.5em}
+ol{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line);padding:18px 0}h2{font-size:18px;margin:0}h2 a{color:inherit}
+.meta{color:var(--soft);font-size:14px}.why{margin-top:8px}q{color:var(--soft)}
+</style></head><body><main>
+<h1>RoleMatch</h1><p class="sub">Say what you want to do in your own words. Every reason comes with a line from the posting.</p>
+<form id="f"><label for="want">What do you want to do?</label><textarea id="want" required minlength="3" maxlength="500">I like making the screens people use in a browser</textarea>
+<div class="row"><div><label for="loc">Only in this place</label><input id="loc" maxlength="60" placeholder="India"></div>
+<div><label for="avoid">Never show jobs that mention</label><input id="avoid" placeholder="on-call, travel"></div></div><button id="go">Find matches</button></form>
+<p id="status" role="status"></p><ol id="out"></ol></main>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+$("f").addEventListener("submit",async ev=>{ev.preventDefault();$("go").disabled=true;$("out").replaceChildren();$("status").textContent="Searching";
+ try{const r=await fetch("/match",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({want:$("want").value,location:$("loc").value.trim(),avoid:$("avoid").value.split(",").map(s=>s.trim()).filter(Boolean).slice(0,10)})});
+  if(!r.ok)throw new Error();const jobs=await r.json();
+  $("status").textContent=jobs.length?`Best ${jobs.length} matches`:"Nothing fits those limits. Try removing one.";
+  for(const j of jobs){const li=el("li"),h=el("h2"),a=el("a",j.title);if(/^https?:/.test(j.url))a.href=j.url;a.target="_blank";a.rel="noopener";h.append(a);
+   const why=el("p",j.why.reason+". ".slice(/[.!?]$/.test(j.why.reason)?1:0),"why");why.append(el("q",j.why.quote));li.append(h,el("p",`${j.company}, ${j.location}`,"meta"),why);$("out").append(li)}
+ }catch{$("status").textContent="The search failed. Check that the server is running, then try again."}finally{$("go").disabled=false}});
+</script></body></html>
